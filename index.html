@@ -67,6 +67,8 @@
         "mainEntity": [
           { "@type": "Question", "name": "Funciona no iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "O app é feito para Android e iOS a partir do mesmo código, mas hoje a versão distribuída é a de Android. A versão para iPhone ainda não foi publicada." } },
           { "@type": "Question", "name": "Preciso de internet?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Todo o uso é offline. A internet só entra quando você mesmo envia um arquivo por WhatsApp, e-mail ou outro app." } },
+          { "@type": "Question", "name": "Quanto tempo vale a chave?", "acceptedAnswer": { "@type": "Answer", "text": "A primeira chave de um email ou aparelho é de teste e vale 3 dias. Emails aprovados recebem chaves com o prazo combinado. Quando a chave vence, seus dados continuam no celular: mande o código de novo para receber outra." } },
+          { "@type": "Question", "name": "Mandei o código e a chave não chegou.", "acceptedAnswer": { "@type": "Answer", "text": "A resposta costuma chegar em poucos minutos. Confira a caixa de spam e se o código no email é o mesmo da tela do app. Pedidos depois do teste, ou com mais de um código no mesmo email, esperam aprovação e podem demorar mais." } },
           { "@type": "Question", "name": "Troquei de celular. E agora?", "acceptedAnswer": { "@type": "Answer", "text": "Faça um backup no celular antigo e restaure no novo. O novo aparelho terá outro código e precisa de uma chave de ativação própria." } },
           { "@type": "Question", "name": "Reinstalei o app e o código do aparelho mudou.", "acceptedAnswer": { "@type": "Answer", "text": "É esperado: cada instalação gera um código novo. Mande o código novo para receber outra chave. Arquivos .jah feitos para o código antigo também precisam ser reenviados." } },
           { "@type": "Question", "name": "Como mando um clone para outra pessoa?", "acceptedAnswer": { "@type": "Answer", "text": "Peça o código do aparelho dela, abra o clone e toque em “Enviar (.jah)”. Ela abre o arquivo no GrowerJah e confirma. O passo a passo completo está no manual dos arquivos .jah." } },
@@ -193,8 +195,11 @@
     .checks li::before { content: ""; position: absolute; left: 0; top: 3px; width: 20px; height: 20px; border-radius: 50%; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F6E4E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/13px no-repeat; }
 
     /* Steps */
-    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: step; }
-    @media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
+    @media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .steps { grid-template-columns: 1fr; } }
+    .activation-note { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 28px; }
+    .activation-note p { margin: 0; color: var(--muted); max-width: 62ch; }
     .step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; position: relative; }
     .step::before { counter-increment: step; content: counter(step); font-family: var(--serif); font-size: 2.6rem; color: var(--leaf); line-height: 1; display: block; margin-bottom: 12px; }
     .step h3 { margin: 0 0 6px; font-size: 1.1rem; }
@@ -245,7 +250,7 @@
         <a href="#privacidade">Privacidade</a>
         <a href="#perguntas">Perguntas</a>
       </nav>
-      <a class="btn btn-primary btn-small" href="#comecar">Começar</a>
+      <a class="btn btn-primary btn-small" href="download/">Baixar</a>
     </div>
   </header>
 
@@ -258,7 +263,7 @@
           <h1>O diário do seu cultivo, <em>do clone à colheita.</em></h1>
           <p class="lead">GrowerJah registra cada planta, cada rega, cada fertilizante e cada tratamento, com fotos, etiquetas QR e custos. Tudo fica no seu celular: sem conta, sem nuvem, sem internet.</p>
           <div class="cta">
-            <a class="btn btn-primary" href="#comecar">Como conseguir o app</a>
+            <a class="btn btn-primary" href="download/">Baixar para Android</a>
             <a class="btn btn-ghost" href="#recursos">Ver recursos</a>
           </div>
           <ul class="facts">
@@ -380,22 +385,30 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Como começar</span>
-          <h2>Três passos até o primeiro registro.</h2>
-          <p>O GrowerJah é distribuído diretamente, sem loja de aplicativos. Cada cópia é ativada para um aparelho.</p>
+          <h2>Quatro passos até o primeiro registro.</h2>
+          <p>O GrowerJah é distribuído diretamente, sem loja de aplicativos. Cada cópia é ativada para um aparelho, e a chave chega por email.</p>
         </div>
         <div class="steps">
           <div class="step reveal">
             <h3>Instale o app</h3>
-            <p>Receba o arquivo de instalação (APK) de quem distribui o GrowerJah para você e instale no seu Android.</p>
+            <p>Baixe o APK na <a href="download/">página de download</a> e instale no seu Android. O app é distribuído fora da Play Store.</p>
           </div>
           <div class="step reveal">
-            <h3>Envie o código do aparelho</h3>
-            <p>Ao abrir, o app mostra um código de 10 caracteres, como <span class="code">ABCDE-12345</span>. Copie e mande para quem te passou o app.</p>
+            <h3>Copie o código do aparelho</h3>
+            <p>Ao abrir, o app mostra a tela “Ativar o GrowerJah” com um código de 10 caracteres, como <span class="code">ABCDE-12345</span>. Toque em “Copiar código”.</p>
           </div>
           <div class="step reveal">
-            <h3>Cole a chave de ativação</h3>
-            <p>Você recebe uma chave feita só para o seu celular. Cole, toque em Ativar e comece a registrar suas plantas.</p>
+            <h3>Mande o código por email</h3>
+            <p>Envie um email para <a href="mailto:ativacao@growerjah.app?subject=Ativa%C3%A7%C3%A3o%20GrowerJah&amp;body=C%C3%B3digo%20do%20aparelho%3A%20">ativacao@growerjah.app</a> com o código no assunto ou no texto. Um código por email.</p>
           </div>
+          <div class="step reveal">
+            <h3>Cole a chave e toque em Ativar</h3>
+            <p>Em poucos minutos chega a resposta com a chave, que começa com <span class="code">VDX1.</span> Cole no campo “Chave de ativação” e toque em “Ativar”.</p>
+          </div>
+        </div>
+        <div class="activation-note reveal">
+          <p>A primeira chave é de teste e vale 3 dias. Emails aprovados recebem chaves com o prazo combinado. Para renovar, mande o código de novo e cole a chave nova em Configurações › Ativação › “Inserir nova chave”.</p>
+          <a class="btn btn-primary btn-small" href="mailto:ativacao@growerjah.app?subject=Ativa%C3%A7%C3%A3o%20GrowerJah&amp;body=C%C3%B3digo%20do%20aparelho%3A%20">Pedir chave por email</a>
         </div>
       </div>
     </section>
@@ -433,6 +446,14 @@
           <details>
             <summary>Preciso de internet?</summary>
             <p>Não. Todo o uso é offline. A internet só entra quando você mesmo envia um arquivo por WhatsApp, e-mail ou outro app.</p>
+          </details>
+          <details>
+            <summary>Quanto tempo vale a chave?</summary>
+            <p>A primeira chave de um email ou aparelho é de teste e vale 3 dias. Emails aprovados recebem chaves com o prazo combinado. Quando a chave vence, seus dados continuam no celular: mande o código de novo para receber outra.</p>
+          </details>
+          <details>
+            <summary>Mandei o código e a chave não chegou.</summary>
+            <p>A resposta costuma chegar em poucos minutos. Confira a caixa de spam e se o código no email é o mesmo da tela do app. Pedidos depois do teste, ou com mais de um código no mesmo email, esperam aprovação e podem demorar mais.</p>
           </details>
           <details>
             <summary>Troquei de celular. E agora?</summary>
