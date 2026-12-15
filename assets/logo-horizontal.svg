@@ -1,0 +1,59 @@
+<svg width="480" height="160" viewBox="0 0 480 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="growerjah-grad-h" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#66BB6A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Icon section -->
+  <g>
+    <!-- Background circle -->
+    <circle cx="80" cy="80" r="78" fill="#f8fff5" stroke="#2E7D32" stroke-width="1.5"/>
+
+    <!-- Stem -->
+    <path d="M 80 110 Q 75 90 80 70 Q 85 50 80 30"
+          fill="none" stroke="url(#growerjah-grad-h)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Left leaf -->
+    <ellipse cx="55" cy="75" rx="20" ry="28" transform="rotate(-35 55 75)"
+             fill="#66BB6A" opacity="0.85"/>
+
+    <!-- Right leaf -->
+    <ellipse cx="105" cy="60" rx="20" ry="28" transform="rotate(35 105 60)"
+             fill="#2E7D32" opacity="0.9"/>
+
+    <!-- Top left leaf -->
+    <ellipse cx="70" cy="35" rx="16" ry="24" transform="rotate(-50 70 35)"
+             fill="#81C784" opacity="0.8"/>
+
+    <!-- Top right leaf -->
+    <ellipse cx="90" cy="30" rx="16" ry="24" transform="rotate(45 90 30)"
+             fill="#66BB6A" opacity="0.85"/>
+
+    <!-- Growth indicator -->
+    <g opacity="0.5">
+      <rect x="50" y="115" width="3" height="25" fill="#2E7D32"/>
+      <rect x="62" y="110" width="3" height="30" fill="#2E7D32"/>
+      <rect x="74" y="105" width="3" height="35" fill="#2E7D32"/>
+      <rect x="86" y="110" width="3" height="30" fill="#2E7D32"/>
+      <rect x="98" y="115" width="3" height="25" fill="#2E7D32"/>
+    </g>
+
+    <!-- Accent dot -->
+    <circle cx="80" cy="110" r="2.5" fill="#FFA726"/>
+  </g>
+
+  <!-- Text section -->
+  <g>
+    <!-- "GrowerJah" wordmark -->
+    <text x="200" y="110" font-family="'Segoe UI', Tahoma, Geneva, sans-serif" font-size="56" font-weight="600" fill="#1b5e20">
+      GrowerJah
+    </text>
+
+    <!-- Tagline -->
+    <text x="200" y="135" font-family="'Segoe UI', Tahoma, Geneva, sans-serif" font-size="13" fill="#666" letter-spacing="0.5">
+      Garden Tracking Made Simple
+    </text>
+  </g>
+</svg>
