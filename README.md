@@ -8,7 +8,7 @@ Site da organização GrowerJah, publicado em https://growerjah.github.io pelo G
 
 ## Desenvolver
 
-- `make serve`: abre o site em http://localhost:8090 para ver (outra porta: `make serve PORT=9000`) as mudanças antes de publicar  |  TLDR: prévia local, sem build
+- `make serve`: abre o site em http://localhost:8765 para ver as mudanças antes de publicar (porta ocupada? `make serve PORT=8766`)  |  TLDR: prévia local, sem build
 - `git add -A && git commit -m "..."`: grava as mudanças  |  TLDR: nada sobe sem commit
 - `make publish`: envia para o GitHub; o GitHub Pages republica em cerca de 1 minuto  |  TLDR: recusa se houver mudança sem commit
 - `make status`: mostra mudanças locais e se o Pages já terminou de publicar

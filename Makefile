@@ -1,4 +1,4 @@
-PORT ?= 8090
+PORT ?= 8765
 
 .PHONY: serve publish status
 
