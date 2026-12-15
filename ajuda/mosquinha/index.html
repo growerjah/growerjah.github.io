@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Como enviar um erro ou dúvida com a mosquinha | Grower Jah Club</title>
+  <meta name="description" content="Ligue a mosquinha nas Configurações do GrowerJah, toque nela na tela do problema, escreva o que aconteceu e envie o PDF para contato@growerjah.app.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://growerjah.app/ajuda/mosquinha/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Grower Jah Club">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://growerjah.app/ajuda/mosquinha/">
+  <meta property="og:title" content="Como enviar um erro ou dúvida com a mosquinha do GrowerJah">
+  <meta property="og:description" content="Três passos: ligar a mosquinha, relatar na tela do problema e enviar o PDF para o Grower Jah Club.">
+  <meta property="og:image" content="https://growerjah.app/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo do Grower Jah Club ao lado do texto: GrowerJah, o diário do seu cultivo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Como enviar um erro ou dúvida com a mosquinha do GrowerJah">
+  <meta name="twitter:description" content="Ligue a mosquinha, toque nela na tela do problema e envie o relato.">
+  <meta name="twitter:image" content="https://growerjah.app/assets/og-image.png">
+  <meta name="theme-color" content="#1F6E4E">
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <style>
+    :root {
+      --green: #1F6E4E; --green-deep: #134631; --leaf: #66BB6A; --mint: #DDEFE3;
+      --soil: #8A5A2D; --soil-soft: #F3E7D8; --paper: #F2F5EF; --ink: #1F2220;
+      --muted: #59625C; --line: #D8E0D6; --card: #FFFFFF; --radius: 22px;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: var(--green); }
+    .wrap { width: min(880px, 100% - 40px); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .bar { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.15rem; }
+    .brand img { width: 38px; height: 38px; }
+    .back { color: var(--muted); text-decoration: none; font-size: .95rem; }
+    .eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--soil); background: var(--soil-soft); padding: 6px 12px; border-radius: 999px; }
+    h1 { font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.1; color: var(--green-deep); margin: 16px 0 12px; letter-spacing: -.02em; }
+    h2 { font-family: var(--serif); font-size: 1.6rem; color: var(--green-deep); margin: 0 0 14px; }
+    .lead { font-size: 1.12rem; color: var(--muted); max-width: 60ch; margin: 0; }
+    main { padding: 48px 0 72px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; margin-top: 28px; }
+    .get { display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 999px; font-weight: 700; font-size: 1.05rem; text-decoration: none; background: var(--green); color: #fff; }
+    .btn:hover { background: var(--green-deep); }
+    .meta { color: var(--muted); font-size: .95rem; margin: 0; }
+    .meta strong { color: var(--ink); }
+    ol.steps { margin: 0; padding-left: 1.3em; }
+    ol.steps li { margin: 0 0 12px; padding-left: .3em; }
+    ol.steps li::marker { color: var(--green); font-weight: 700; }
+    .code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: .06em; background: var(--mint); color: var(--green-deep); padding: 2px 8px; border-radius: 6px; font-size: .92em; overflow-wrap: anywhere; }
+    .note { color: var(--muted); font-size: .95rem; }
+    footer { padding: 36px 0 48px; color: var(--muted); font-size: .92rem; border-top: 1px solid var(--line); }
+    .shots { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin: 22px 0 6px; }
+    .shots figure { margin: 0; text-align: center; width: min(190px, calc(50% - 9px)); }
+    .shots img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+    .shots figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+    ul.tips { margin: 0; padding-left: 1.2em; }
+    ul.tips li { margin: 0 0 10px; }
+    .pdf { margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../../" aria-label="Grower Jah Club, início"><img src="../../assets/logo.png" alt="" width="38" height="38"> Grower Jah Club</a>
+      <a class="back" href="../../#perguntas">Perguntas</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <span class="eyebrow">Ajuda</span>
+    <h1>Enviar um erro ou uma dúvida com a mosquinha</h1>
+    <p class="lead">A mosquinha voa por cima das telas do GrowerJah. Toque nela na tela onde viu o problema, escreva o que aconteceu e o app guarda um print daquela tela junto com o seu texto. Depois você manda tudo num PDF para a gente.</p>
+
+    <section class="card">
+      <h2>1. Ligar a mosquinha</h2>
+      <ol class="steps">
+        <li>Abra o menu (as três linhas no canto de cima, ou <strong>Mais</strong> na barra de baixo) e toque em <strong>Configurações</strong>.</li>
+        <li>Desça até o cartão <strong>Relatórios de depuração</strong>.</li>
+        <li>Ligue a chave <strong>Mostrar a mosca de relatório de erros</strong>. A mosca começa a voar na hora.</li>
+      </ol>
+      <div class="shots">
+        <figure><img src="img/mosca-01-desligada.png" alt="Cartão Relatórios de depuração com a chave da mosca desligada" width="540" height="1200" loading="lazy"><figcaption>Chave desligada</figcaption></figure>
+        <figure><img src="img/mosca-02-ligada.png" alt="A chave ligada e a mosca voando no canto da tela" width="540" height="1200" loading="lazy"><figcaption>Chave ligada: a mosca aparece</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Relatar na tela do problema</h2>
+      <ol class="steps">
+        <li>Vá até a tela onde está o erro ou a dúvida. Se a mosca estiver em cima de algo que você quer mostrar, arraste-a para outro canto.</li>
+        <li><strong>Toque rápido na mosca.</strong> O app pergunta “Relatar um problema ou dúvida?” e tira o print da tela. Toque em <strong>Sim</strong>.</li>
+        <li>Escreva o que aconteceu, o que deveria mudar ou qual é a sua dúvida: o que você tocou, o que esperava e o que apareceu.</li>
+        <li>Toque em <strong>Salvar relato</strong>. Aparece “Relato salvo” no pé da tela.</li>
+      </ol>
+      <div class="shots">
+        <figure><img src="img/mosca-03-tela.png" alt="Painel do app com a mosca voando sobre o título" width="540" height="1200" loading="lazy"><figcaption>A mosca sobre a tela com o problema</figcaption></figure>
+        <figure><img src="img/mosca-04-confirmar.png" alt="Pergunta Relatar um problema ou dúvida, com os botões Não e Sim" width="540" height="1200" loading="lazy"><figcaption>Toque na mosca e confirme com Sim</figcaption></figure>
+        <figure><img src="img/mosca-05-escrever.png" alt="Janela Relatar problema ou dúvida com o texto digitado" width="540" height="1200" loading="lazy"><figcaption>Escreva o problema ou a dúvida</figcaption></figure>
+        <figure><img src="img/mosca-06-guardado.png" alt="Mensagem Relato salvo no pé da tela" width="540" height="1200" loading="lazy"><figcaption>Relato salvo</figcaption></figure>
+      </div>
+      <p class="note">Vários problemas? Repita em cada tela: os relatos se acumulam e vão juntos no próximo envio. Segurar o dedo na mosca só a espanta por alguns segundos, sem abrir o relato.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Enviar para o Grower Jah Club</h2>
+      <ol class="steps">
+        <li>Volte em <strong>Configurações &gt; Relatórios de depuração</strong> e toque em <strong>Compartilhar relatórios de depuração</strong>.</li>
+        <li>O app monta um PDF com todos os prints e textos e abre a janela de compartilhar do celular.</li>
+        <li>Escolha o seu email e envie para <a href="mailto:contato@growerjah.app?subject=Relato%20GrowerJah">contato@growerjah.app</a>, ou mande pelo WhatsApp para quem te passou o app.</li>
+      </ol>
+      <div class="shots">
+        <figure><img src="img/mosca-07-compartilhar.png" alt="Botão Compartilhar relatórios de depuração nas Configurações" width="540" height="1200" loading="lazy"><figcaption>Compartilhar relatórios de depuração</figcaption></figure>
+        <figure><img src="img/mosca-08-enviar.png" alt="Janela de compartilhar do Android com o PDF dos relatos" width="540" height="1200" loading="lazy"><figcaption>Escolha por onde enviar o PDF</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Depois de enviar</h2>
+      <ul class="tips">
+        <li><strong>Os relatos continuam no celular</strong>, para você poder reenviar se o email não sair.</li>
+        <li>Quando a gente confirmar que recebeu, toque em <strong>Limpar relatórios</strong> no mesmo cartão. Isso apaga os prints e textos salvos e não tem desfazer.</li>
+        <li>Para esconder a mosca, desligue a mesma chave nas Configurações.</li>
+        <li><strong>Só vai o que você relatou:</strong> suas plantas e registros não saem do aparelho.</li>
+        <li>Não achou a chave? Ela existe a partir da versão 1.0.50. <a href="../../download/">Baixe a versão nova</a> e instale por cima.</li>
+      </ul>
+      <p class="pdf"><a class="btn" href="../../docs/manual-mosquinha.pdf">Baixar este guia em PDF</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">GrowerJah, o app do Grower Jah Club. <a href="../../">growerjah.app</a></div>
+  </footer>
+</body>
+</html>
