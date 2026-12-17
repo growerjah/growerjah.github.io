@@ -165,7 +165,7 @@ def page(lang, depth, title, description, canonical, lang_links, content):
 {content}
   </main>
   <footer>
-    <div class="wrap">GrowerJah, o app do Grower Jah Club. <a href="mailto:contato@growerjah.app">contato@growerjah.app</a></div>
+    <div class="wrap">GrowerJah, o app do Grower Jah Club. <a href="mailto:contato@growerjah.app">contato@growerjah.app</a><br>Grower Jah Club · CNPJ 43.970.176/0001-89</div>
   </footer>
 </body>
 </html>
